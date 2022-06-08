@@ -7,7 +7,7 @@ When there's two or more water sources with a one block gap between them, a new 
 * **when set to 2 (default value)**: Water sources can form in fluidloggable blocks (vanilla 1.13+ behavior).
 
 ## applyDefaults
-By default, this mod allows a certain selection of vanilla & certain **correctly programed** modded blocks to be fluidlogged. Setting this to false allows for a blank slate to add fluidloggable blocks only through the `whitelist`, more info about that below.
+By default, this mod allows a certain selection of vanilla & certain **correctly programed** modded blocks to be fluidlogged. Setting this to false allows for a blank slate to add fluidloggable blocks only through the [`whitelist`](https://github.com/CleanroomMC/Fluidlogged-API/wiki/Config#whitelist), more info about that below.
 
 (The default blocks include: anvils, banners, barriers, beacons, brewing stands, buttons, comparators, chests, daylight detectors, doors, dragon egg, enchantment tables, end portal frames, end rods, ender chests, fences, fence gates, glass panes, half slabs, hoppers, iron bars, leaves, levers, mob heads, mob spawners, pressure plates, pistons (while extended), rails, repeaters, redstone torches, redstone wires, trapdoors, tripwire hooks, tripwire string, signs, and walls)
 
